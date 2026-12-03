@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700;800&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=2">
+  <link rel="stylesheet" href="style.css?v=4">
 </head>
 <body>
   <div class="cursor-glow" aria-hidden="true"></div>
@@ -41,12 +41,10 @@
           </div>
           <div class="hero-tools"><span>PREMIERE PRO</span><span>AFTER EFFECTS</span><span>PHOTOSHOP</span><span>CAPCUT</span></div>
         </div>
-        <div class="hero-art">
-          <div class="art-frame frame-one"><div class="frame-label">FRAME / 01</div><div class="abstract-shape shape-one"></div></div>
-          <div class="art-frame frame-two"><div class="frame-label">CREATIVE IN MOTION</div><div class="abstract-shape shape-two"></div></div>
-          <div class="art-stamp">EDIT<br><i>with</i><br>FEELING</div>
-          <div class="art-index">01 — 06</div>
-        </div>
+        <div class="hero-art profile-hero">
+ <figure class="profile-main"><img src="assets/profile/portrait.webp" alt="Chân dung Hùng Phạm với máy ảnh" fetchpriority="high"><figcaption>HÙNG PHẠM / BEHIND THE LENS</figcaption></figure>
+ <figure class="profile-secondary"><img src="assets/profile/outdoor.webp" alt="Quay phim ngoài trời tại Sa Pa"><figcaption>ON LOCATION / 01</figcaption></figure>
+ </div>
       </div>
       <div class="scroll-note"><span></span> SCROLL TO EXPLORE</div>
     </section>
@@ -67,6 +65,7 @@
           </div>
         </div>
       </div>
+<div class="profile-gallery"><div class="profile-gallery-heading"><h3>Behind the scenes.</h3><p>Những khoảnh khắc trong công việc và hành trình sáng tạo.</p></div><div class="rail-controls"><span>VUỐT / KÉO ĐỂ XEM</span><button data-rail="#profileRail" data-dir="-1" aria-label="Ảnh trước">←</button><button data-rail="#profileRail" data-dir="1" aria-label="Ảnh sau">→</button></div><div class="work-grid profile-rail" id="profileRail"><article class="work-card"><button class="work-image" type="button" aria-label="Xem Chuẩn bị bối cảnh ẩm thực"><img src="assets/profile/food.webp" alt="Chuẩn bị bối cảnh ẩm thực" loading="lazy"></button><div class="work-meta"><h3>Chuẩn bị bối cảnh ẩm thực</h3></div></article><article class="work-card"><button class="work-image" type="button" aria-label="Xem Quay phim ngoài trời"><img src="assets/profile/outdoor.webp" alt="Quay phim ngoài trời" loading="lazy"></button><div class="work-meta"><h3>Quay phim ngoài trời</h3></div></article><article class="work-card"><button class="work-image" type="button" aria-label="Xem Chân dung cùng máy ảnh"><img src="assets/profile/portrait.webp" alt="Chân dung cùng máy ảnh" loading="lazy"></button><div class="work-meta"><h3>Chân dung cùng máy ảnh</h3></div></article><article class="work-card"><button class="work-image" type="button" aria-label="Xem Ghi hình tại studio"><img src="assets/profile/studio.webp" alt="Ghi hình tại studio" loading="lazy"></button><div class="work-meta"><h3>Ghi hình tại studio</h3></div></article><article class="work-card"><button class="work-image" type="button" aria-label="Xem Chân dung cinematic"><img src="assets/profile/cinematic.webp" alt="Chân dung cinematic" loading="lazy"></button><div class="work-meta"><h3>Chân dung cinematic</h3></div></article><article class="work-card"><button class="work-image" type="button" aria-label="Xem Không gian hậu kỳ video"><img src="assets/profile/editing.webp" alt="Không gian hậu kỳ video" loading="lazy"></button><div class="work-meta"><h3>Không gian hậu kỳ video</h3></div></article></div></div>
     </section>
 
     <section class="experience section" id="experience">
@@ -187,5 +186,5 @@
     window.addEventListener('pointermove', e => { glow.style.left = e.clientX+'px'; glow.style.top = e.clientY+'px'; });
   </script>
 <div class="reading-progress" aria-hidden="true"></div><nav class="mobile-dock" aria-label="Điều hướng nhanh"><a href="#home">⌂<small>Home</small></a><a href="#about">◎<small>About</small></a><a href="#video-works">▶<small>Video</small></a><a href="#works">▧<small>Photo</small></a><a href="#contact">↗<small>Contact</small></a></nav>
-<dialog id="viewer"><div class="viewer-bar"><span id="viewer-title"></span><button id="viewer-close" aria-label="Đóng">✕</button></div><div id="viewer-content"></div><div class="viewer-controls"><button id="viewer-prev">←</button><button id="viewer-next">→</button></div></dialog><script src="interactions.js?v=2" defer></script></body>
+<dialog id="viewer"><div class="viewer-bar"><span id="viewer-title"></span><button id="viewer-close" aria-label="Đóng">✕</button></div><div id="viewer-content"></div><div class="viewer-controls"><button id="viewer-prev">←</button><button id="viewer-next">→</button></div></dialog><script src="interactions.js?v=4" defer></script></body>
 </html>

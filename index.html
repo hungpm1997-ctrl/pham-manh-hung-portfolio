@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700;800&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=7">
+  <link rel="stylesheet" href="style.css?v=9">
 </head>
 <body>
   <div class="cursor-glow" aria-hidden="true"></div>
@@ -37,6 +37,7 @@
           <p class="hero-desc">Tôi kể câu chuyện bằng hình ảnh, nhịp dựng và cảm xúc. Tập trung vào hậu kỳ video, đồng thời có thể tham gia trọn quy trình sản xuất nội dung từ quay, chụp đến triển khai ý tưởng.</p>
           <div class="hero-actions">
             <a class="button button-primary" href="#video-works">KHÁM PHÁ DỰ ÁN <b>↗</b></a>
+            <div class="hero-call-wrap"><a id="hero-call" class="hero-call" href="tel:0355799097" aria-label="Gọi ngay: 0355 799 097"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7l.5 3a2 2 0 0 1-.6 2.1L7.7 10a16 16 0 0 0 6.3 6.3l1.2-1.3a2 2 0 0 1 2.1-.6l3 .5a2 2 0 0 1 1.7 2z"/></svg><span>GỌI NGAY</span></a><div id="hero-call-number" class="hero-call-number" hidden><small>SỐ ĐIỆN THOẠI</small><a href="tel:0355799097">0355 799 097</a></div></div>
             <a class="text-link" href="#contact">Kết nối với tôi <span>↗</span></a>
           </div>
           <div class="hero-tools"><span>PREMIERE PRO</span><span>AFTER EFFECTS</span><span>PHOTOSHOP</span><span>CAPCUT</span></div>
@@ -186,5 +187,18 @@
     window.addEventListener('pointermove', e => { glow.style.left = e.clientX+'px'; glow.style.top = e.clientY+'px'; });
   </script>
 <div class="reading-progress" aria-hidden="true"></div><nav class="mobile-dock" aria-label="Điều hướng nhanh"><a href="#home">⌂<small>Home</small></a><a href="#about">◎<small>About</small></a><a href="#video-works">▶<small>Video</small></a><a href="#works">▧<small>Photo</small></a><a href="#contact">↗<small>Contact</small></a></nav>
-<dialog id="viewer"><div class="viewer-bar"><span id="viewer-title"></span><button id="viewer-close" aria-label="Đóng">✕</button></div><div id="viewer-content"></div><div class="viewer-controls"><button id="viewer-prev">←</button><button id="viewer-next">→</button></div></dialog><script src="interactions.js?v=7" defer></script></body>
+<dialog id="viewer"><div class="viewer-bar"><span id="viewer-title"></span><button id="viewer-close" aria-label="Đóng">✕</button></div><div id="viewer-content"></div><div class="viewer-controls"><button id="viewer-prev">←</button><button id="viewer-next">→</button></div></dialog><script src="interactions.js?v=7" defer></script><script>
+(() => {
+ const call = document.getElementById('hero-call');
+ const number = document.getElementById('hero-call-number');
+ const mobile = /Android|iPhone|iPad|iPod|Windows Phone/i.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+ if (!mobile) { call.setAttribute('aria-expanded','false'); call.setAttribute('aria-controls',number.id); }
+ call.addEventListener('click', event => {
+   if (mobile) return;
+   event.preventDefault(); number.hidden = !number.hidden;
+   call.setAttribute('aria-expanded',String(!number.hidden));
+ });
+ document.addEventListener('keydown', event => { if(event.key === 'Escape' && !number.hidden){ number.hidden=true; call.setAttribute('aria-expanded','false'); call.focus(); } });
+})();
+</script></body>
 </html>
